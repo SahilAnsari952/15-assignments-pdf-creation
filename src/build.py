@@ -7,6 +7,9 @@ from pygments.formatters import HtmlFormatter
 sys.path.insert(0, os.path.dirname(__file__))
 from content import ASSIGNMENTS
 
+STUDENT_NAME = "Sahil Ansari"
+ROLL_NO = "047"
+
 OUT = os.path.join(os.path.dirname(__file__), "..", "html")
 os.makedirs(OUT, exist_ok=True)
 
@@ -68,7 +71,8 @@ for a in ASSIGNMENTS:
 <title>Assignment {a["no"]} - {html.escape(a["title"])}</title><style>{CSS}</style></head>
 <body>
 <header>
-  <div class="kicker">Python Programming · Assignment {a["no"]}</div>
+  <div class="topline"><span class="kicker">Python Programming · Assignment {a["no"]}</span>
+    <span class="student"><b>Name:</b> {STUDENT_NAME} &nbsp;|&nbsp; <b>Roll No.:</b> {ROLL_NO}</span></div>
   <h1>Assignment {a["no"]}: {html.escape(a["title"])}</h1>
   <div class="concepts"><b>Concepts covered:</b> {chips}</div>
 </header>

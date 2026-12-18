@@ -28,3 +28,6 @@ code { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 
 .note { margin-top: 10px; background: #fff8e1; border-left: 4px solid #f9a825; padding: 6px 10px; font-size: 9.5pt; border-radius: 3px; }
 .cell, pre.output { break-inside: auto; }
 .label { break-after: avoid; }
+.topline { display: flex; justify-content: space-between; align-items: baseline; }
+.student { font-size: 10pt; color: #1f2430; }
+.hl pre, pre.output, code { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }

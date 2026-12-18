@@ -9,7 +9,7 @@ const fs = require('fs'), path = require('path');
     await page.goto('file://' + path.join(dir, f));
     await page.pdf({ path: path.join(out, f.replace('.html', '.pdf')), format: 'A4', printBackground: true,
       displayHeaderFooter: true, headerTemplate: '<span></span>',
-      footerTemplate: '<div style="font-size:8px;width:100%;text-align:center;color:#888">Page <span class="pageNumber"></span> of <span class="totalPages"></span></div>' });
+      footerTemplate: '<div style="font-size:8px;width:100%;text-align:center;color:#888">Sahil Ansari · Roll No. 047 · Page <span class="pageNumber"></span> of <span class="totalPages"></span></div>' });
     console.log('pdf', f);
   }
   await browser.close();
